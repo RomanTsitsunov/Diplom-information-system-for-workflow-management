@@ -9,9 +9,7 @@ A Kanban-style web application for managing the workflow of a software developme
 
 ## Demo
 
-![Demo of the application, played at 3x speed](docs/demo.gif)
-
-The preview is played at 3x speed. [Watch the full video](docs/demo.mp4) (1.5 min). The interface is in Russian.
+![Demo of the application](demo.gif)
 
 ## Features
 
