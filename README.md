@@ -7,11 +7,6 @@ A Kanban-style web application for managing the workflow of a software developme
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1)
 ![TypeScript](https://img.shields.io/badge/TypeScript-React-3178C6)
 
-## Demo
-
-
-[Watch the full video](demo.mp4) (1.5 min).
-
 ## Features
 
 - **Workspaces, boards and lists** to organize work by project and stage
