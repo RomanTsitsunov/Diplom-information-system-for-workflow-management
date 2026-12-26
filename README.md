@@ -9,7 +9,8 @@ A Kanban-style web application for managing the workflow of a software developme
 
 ## Demo
 
-![Demo of the application](demo.gif)
+
+[Watch the full video](demo.mp4) (1.5 min).
 
 ## Features
 
